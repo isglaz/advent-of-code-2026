@@ -7,6 +7,8 @@ fun inputAsInts(name: String) = Path("src/$name.txt").readText().trim().lines().
 
 fun inputAsString(name: String) = Path("src/$name.txt").readText()
 
+fun inputAsLines(name: String) = Path("src/$name.txt").readText().trim().lines()
+
 /**
  * Converts string to md5 hash.
  */
